@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T14:50:29.467935",
+  "lastUpdated": "2026-11-30T16:42:13.506661",
   "season": 2026,
   "leagueId": 12705243,
   "settings": {
@@ -167,7 +167,7 @@
       "pointsFor": 1441.04,
       "pointsAgainst": 1477.92,
       "playoffSeed": 0,
-      "playoffPct": 55.55
+      "playoffPct": 58.12500000000001
     },
     {
       "id": 2,
@@ -180,7 +180,7 @@
       "pointsFor": 1284.52,
       "pointsAgainst": 1357.28,
       "playoffSeed": 0,
-      "playoffPct": 65.3
+      "playoffPct": 65.0
     },
     {
       "id": 3,
@@ -193,7 +193,7 @@
       "pointsFor": 1389.8,
       "pointsAgainst": 1427.38,
       "playoffSeed": 0,
-      "playoffPct": 35.5
+      "playoffPct": 35.175
     },
     {
       "id": 4,
@@ -219,7 +219,7 @@
       "pointsFor": 1322.1599999999999,
       "pointsAgainst": 1385.82,
       "playoffSeed": 0,
-      "playoffPct": 36.3
+      "playoffPct": 44.05
     },
     {
       "id": 6,
@@ -232,7 +232,7 @@
       "pointsFor": 1334.9399999999998,
       "pointsAgainst": 1393.6,
       "playoffSeed": 0,
-      "playoffPct": 14.95
+      "playoffPct": 11.025
     },
     {
       "id": 7,
@@ -245,7 +245,7 @@
       "pointsFor": 1546.7399999999998,
       "pointsAgainst": 1456.34,
       "playoffSeed": 0,
-      "playoffPct": 79.07499999999999
+      "playoffPct": 73.175
     },
     {
       "id": 8,
@@ -258,7 +258,7 @@
       "pointsFor": 1288.1,
       "pointsAgainst": 1414.7,
       "playoffSeed": 0,
-      "playoffPct": 13.325000000000001
+      "playoffPct": 13.450000000000001
     }
   ],
   "schedule": {
@@ -24411,10 +24411,10 @@
         "week": 12,
         "homeTeamId": 7,
         "awayTeamId": 1,
-        "homeScore": 41.0,
-        "awayScore": 54.36,
-        "homeScoreApi": 41.0,
-        "awayScoreApi": 54.36,
+        "homeScore": 108.84,
+        "awayScore": 137.56,
+        "homeScoreApi": 108.84,
+        "awayScoreApi": 137.56,
         "isBye": false,
         "homeLineup": [
           {
@@ -24423,7 +24423,7 @@
             "position": "RB",
             "slot": "RB",
             "points": 19.5,
-            "projected": 14.18,
+            "projected": 14.16,
             "breakdown": {
               "Rushing Yards": 11.7,
               "TD Rush": 6.0,
@@ -24442,20 +24442,34 @@
             "proTeam": "MIN",
             "position": "WR",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 20.1,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 15.4,
+            "projected": 20.09,
+            "breakdown": {
+              "Each reception": 8.0,
+              "Receiving Yards": 7.4
+            },
+            "rawStats": {
+              "Each reception": 8.0,
+              "Receiving Yards": 74.0
+            }
           },
           {
             "name": "Trey McBride",
             "proTeam": "ARI",
             "position": "TE",
             "slot": "TE",
-            "points": 0.0,
-            "projected": 14.39,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 18.7,
+            "projected": 14.38,
+            "breakdown": {
+              "Each reception": 6.0,
+              "Receiving Yards": 6.7,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Each reception": 6.0,
+              "Receiving Yards": 67.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Davante Adams",
@@ -24472,10 +24486,20 @@
             "proTeam": "CIN",
             "position": "QB",
             "slot": "QB",
-            "points": 0.0,
-            "projected": 21.39,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 17.14,
+            "projected": 19.56,
+            "breakdown": {
+              "TD Pass": 4.0,
+              "Rushing Yards": 3.5,
+              "TD Rush": 6.0,
+              "Passing Yards": 5.64
+            },
+            "rawStats": {
+              "TD Pass": 1.0,
+              "Rushing Yards": 35.0,
+              "TD Rush": 1.0,
+              "Passing Yards": 141.0
+            }
           },
           {
             "name": "Tee Higgins",
@@ -24483,7 +24507,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 0.0,
-            "projected": 15.84,
+            "projected": 0.0,
             "breakdown": {},
             "rawStats": {}
           },
@@ -24493,7 +24517,7 @@
             "position": "WR",
             "slot": "RB/WR/TE",
             "points": 14.0,
-            "projected": 12.26,
+            "projected": 12.34,
             "breakdown": {
               "Rushing Yards": 1.2,
               "Each reception": 6.0,
@@ -24510,10 +24534,16 @@
             "proTeam": "PIT",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 14.76,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 5.6,
+            "projected": 14.47,
+            "breakdown": {
+              "Rushing Yards": 4.6,
+              "Each reception": 1.0
+            },
+            "rawStats": {
+              "Rushing Yards": 46.0,
+              "Each reception": 1.0
+            }
           },
           {
             "name": "J.K. Dobbins",
@@ -24530,20 +24560,36 @@
             "proTeam": "ATL",
             "position": "TE",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 8.29,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 4.9,
+            "projected": 8.38,
+            "breakdown": {
+              "Each reception": 3.0,
+              "Receiving Yards": 1.9
+            },
+            "rawStats": {
+              "Each reception": 3.0,
+              "Receiving Yards": 19.0
+            }
           },
           {
             "name": "Aaron Jones Sr.",
             "proTeam": "MIN",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 10.29,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 14.0,
+            "projected": 10.28,
+            "breakdown": {
+              "Rushing Yards": 4.0,
+              "TD Rush": 6.0,
+              "Each reception": 3.0,
+              "Receiving Yards": 1.0
+            },
+            "rawStats": {
+              "Rushing Yards": 40.0,
+              "TD Rush": 1.0,
+              "Each reception": 3.0,
+              "Receiving Yards": 10.0
+            }
           },
           {
             "name": "Isiah Pacheco",
@@ -24578,10 +24624,14 @@
             "proTeam": "LV",
             "position": "K",
             "slot": "K",
-            "points": 0.0,
-            "projected": 6.75,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 11.0,
+            "projected": 6.09,
+            "breakdown": {
+              "FG Made (50-59 yards)": 4.0
+            },
+            "rawStats": {
+              "FG Made (50-59 yards)": 1.0
+            }
           },
           {
             "name": "Khalil Shakir",
@@ -24589,7 +24639,7 @@
             "position": "WR",
             "slot": "BE",
             "points": 6.3,
-            "projected": 8.94,
+            "projected": 8.92,
             "breakdown": {
               "Each reception": 3.0,
               "Receiving Yards": 3.3
@@ -24605,7 +24655,7 @@
             "position": "RB",
             "slot": "BE",
             "points": 28.5,
-            "projected": 13.82,
+            "projected": 14.14,
             "breakdown": {
               "Rushing Yards": 18.4,
               "TD Rush": 6.0,
@@ -24624,10 +24674,14 @@
             "proTeam": "NO",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 0.0,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 2.1,
+            "projected": 5.0,
+            "breakdown": {
+              "Rushing Yards": 2.1
+            },
+            "rawStats": {
+              "Rushing Yards": 21.0
+            }
           }
         ],
         "awayLineup": [
@@ -24637,7 +24691,7 @@
             "position": "RB",
             "slot": "RB",
             "points": 48.2,
-            "projected": 25.6,
+            "projected": 26.17,
             "breakdown": {
               "Rushing Yards": 20.5,
               "TD Rush": 18.0,
@@ -24656,40 +24710,68 @@
             "proTeam": "ATL",
             "position": "WR",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 13.97,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 16.8,
+            "projected": 14.18,
+            "breakdown": {
+              "Each reception": 6.0,
+              "Receiving Yards": 10.8
+            },
+            "rawStats": {
+              "Each reception": 6.0,
+              "Receiving Yards": 108.0
+            }
           },
           {
             "name": "Ashton Jeanty",
             "proTeam": "LV",
             "position": "RB",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 15.35,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 13.8,
+            "projected": 15.66,
+            "breakdown": {
+              "Rushing Yards": 4.2,
+              "Each reception": 3.0,
+              "Receiving Yards": 6.6
+            },
+            "rawStats": {
+              "Rushing Yards": 42.0,
+              "Each reception": 3.0,
+              "Receiving Yards": 66.0
+            }
           },
           {
             "name": "Malik Nabers",
             "proTeam": "NYG",
             "position": "WR",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 16.48,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 11.7,
+            "projected": 16.44,
+            "breakdown": {
+              "Each reception": 4.0,
+              "Receiving Yards": 7.7
+            },
+            "rawStats": {
+              "Each reception": 4.0,
+              "Receiving Yards": 77.0
+            }
           },
           {
             "name": "Quinshon Judkins",
             "proTeam": "CLE",
             "position": "RB",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 15.3,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 8.6,
+            "projected": 15.67,
+            "breakdown": {
+              "Rushing Yards": 4.2,
+              "Each reception": 2.0,
+              "Receiving Yards": 2.4
+            },
+            "rawStats": {
+              "Rushing Yards": 42.0,
+              "Each reception": 2.0,
+              "Receiving Yards": 24.0
+            }
           },
           {
             "name": "Bucky Irving",
@@ -24706,10 +24788,16 @@
             "proTeam": "DEN",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 10.14,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 10.3,
+            "projected": 9.77,
+            "breakdown": {
+              "Each reception": 5.0,
+              "Receiving Yards": 5.3
+            },
+            "rawStats": {
+              "Each reception": 5.0,
+              "Receiving Yards": 53.0
+            }
           },
           {
             "name": "Sam LaPorta",
@@ -24717,7 +24805,7 @@
             "position": "TE",
             "slot": "BE",
             "points": 14.4,
-            "projected": 10.8,
+            "projected": 10.86,
             "breakdown": {
               "Each reception": 4.0,
               "Receiving Yards": 4.4,
@@ -24735,7 +24823,7 @@
             "position": "QB",
             "slot": "BE",
             "points": 1.6,
-            "projected": 12.38,
+            "projected": 11.88,
             "breakdown": {
               "Passing Yards": 5.6,
               "Interceptions Thrown": -3.0
@@ -24750,10 +24838,18 @@
             "proTeam": "PIT",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 9.9,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 12.6,
+            "projected": 9.53,
+            "breakdown": {
+              "Each reception": 3.0,
+              "Receiving Yards": 3.6,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Each reception": 3.0,
+              "Receiving Yards": 36.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Patrick Mahomes",
@@ -24761,7 +24857,7 @@
             "position": "QB",
             "slot": "QB",
             "points": 6.16,
-            "projected": 15.04,
+            "projected": 14.76,
             "breakdown": {
               "Rushing Yards": 0.2,
               "Passing Yards": 6.96
@@ -24777,7 +24873,7 @@
             "position": "WR",
             "slot": "BE",
             "points": 0.0,
-            "projected": 12.91,
+            "projected": 0.0,
             "breakdown": {},
             "rawStats": {}
           },
@@ -24786,30 +24882,46 @@
             "proTeam": "PIT",
             "position": "WR",
             "slot": "IR",
-            "points": 0.0,
-            "projected": 4.71,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 1.7,
+            "projected": 4.53,
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 0.7
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 7.0
+            }
           },
           {
             "name": "Cam Little",
             "proTeam": "JAX",
             "position": "K",
             "slot": "K",
-            "points": 0.0,
+            "points": 14.0,
             "projected": 11.05,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "FG Made (50-59 yards)": 4.0
+            },
+            "rawStats": {
+              "FG Made (50-59 yards)": 1.0
+            }
           },
           {
             "name": "Tank Dell",
             "proTeam": "HOU",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 8.88,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 10.4,
+            "projected": 10.22,
+            "breakdown": {
+              "Each reception": 4.0,
+              "Receiving Yards": 6.4
+            },
+            "rawStats": {
+              "Each reception": 4.0,
+              "Receiving Yards": 64.0
+            }
           },
           {
             "name": "Rome Odunze",
@@ -24817,7 +24929,7 @@
             "position": "WR",
             "slot": "BE",
             "points": 26.7,
-            "projected": 10.91,
+            "projected": 10.89,
             "breakdown": {
               "Each reception": 6.0,
               "Receiving Yards": 8.7,
@@ -24834,10 +24946,18 @@
             "proTeam": "MIN",
             "position": "TE",
             "slot": "TE",
-            "points": 0.0,
-            "projected": 10.9,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 18.3,
+            "projected": 10.89,
+            "breakdown": {
+              "Each reception": 5.0,
+              "Receiving Yards": 7.3,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Each reception": 5.0,
+              "Receiving Yards": 73.0,
+              "TD Reception": 1.0
+            }
           }
         ]
       },
@@ -24845,10 +24965,10 @@
         "week": 12,
         "homeTeamId": 6,
         "awayTeamId": 5,
-        "homeScore": 63.3,
-        "awayScore": 16.0,
-        "homeScoreApi": 63.3,
-        "awayScoreApi": 16.0,
+        "homeScore": 110.0,
+        "awayScore": 134.72,
+        "homeScoreApi": 110.0,
+        "awayScoreApi": 134.72,
         "isBye": false,
         "homeLineup": [
           {
@@ -24857,7 +24977,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 21.6,
-            "projected": 17.77,
+            "projected": 17.89,
             "breakdown": {
               "Each reception": 7.0,
               "Receiving Yards": 14.6
@@ -24873,7 +24993,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 20.4,
-            "projected": 20.33,
+            "projected": 20.34,
             "breakdown": {
               "Each reception": 7.0,
               "Receiving Yards": 13.4
@@ -24898,10 +25018,14 @@
             "proTeam": "NYJ",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 13.76,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 2.3,
+            "projected": 13.84,
+            "breakdown": {
+              "Rushing Yards": 2.3
+            },
+            "rawStats": {
+              "Rushing Yards": 23.0
+            }
           },
           {
             "name": "D'Andre Swift",
@@ -24909,7 +25033,7 @@
             "position": "RB",
             "slot": "BE",
             "points": 29.2,
-            "projected": 14.03,
+            "projected": 14.15,
             "breakdown": {
               "Rushing Yards": 6.5,
               "TD Rush": 6.0,
@@ -24928,30 +25052,50 @@
             "proTeam": "CLE",
             "position": "TE",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 11.07,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 10.9,
+            "projected": 11.46,
+            "breakdown": {
+              "Rushing Yards": -0.3,
+              "Each reception": 6.0,
+              "Receiving Yards": 5.2
+            },
+            "rawStats": {
+              "Rushing Yards": -3.0,
+              "Each reception": 6.0,
+              "Receiving Yards": 52.0
+            }
           },
           {
             "name": "Carnell Tate",
             "proTeam": "TEN",
             "position": "WR",
             "slot": "IR",
-            "points": 0.0,
-            "projected": 11.77,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 22.1,
+            "projected": 11.73,
+            "breakdown": {
+              "Each reception": 8.0,
+              "Receiving Yards": 14.1
+            },
+            "rawStats": {
+              "Each reception": 8.0,
+              "Receiving Yards": 141.0
+            }
           },
           {
             "name": "Mike Evans",
             "proTeam": "SF",
             "position": "WR",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 14.91,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 5.9,
+            "projected": 13.26,
+            "breakdown": {
+              "Each reception": 2.0,
+              "Receiving Yards": 3.9
+            },
+            "rawStats": {
+              "Each reception": 2.0,
+              "Receiving Yards": 39.0
+            }
           },
           {
             "name": "Caleb Williams",
@@ -24959,7 +25103,7 @@
             "position": "QB",
             "slot": "QB",
             "points": 21.3,
-            "projected": 12.67,
+            "projected": 12.57,
             "breakdown": {
               "TD Pass": 8.0,
               "Rushing Yards": 1.5,
@@ -24978,37 +25122,59 @@
             "proTeam": "NYG",
             "position": "TE",
             "slot": "TE",
-            "points": 0.0,
-            "projected": 12.24,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 4.0,
+            "projected": 12.2,
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 3.0
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 30.0
+            }
           },
           {
             "name": "Jonah Coleman",
             "proTeam": "DEN",
             "position": "RB",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 16.87,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 15.2,
+            "projected": 15.95,
+            "breakdown": {
+              "Rushing Yards": 2.6,
+              "Each reception": 8.0,
+              "Receiving Yards": 4.6
+            },
+            "rawStats": {
+              "Rushing Yards": 26.0,
+              "Each reception": 8.0,
+              "Receiving Yards": 46.0
+            }
           },
           {
             "name": "Cam Skattebo",
             "proTeam": "NYG",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 17.42,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 7.3,
+            "projected": 17.39,
+            "breakdown": {
+              "Rushing Yards": 5.3,
+              "Each reception": 1.0,
+              "Receiving Yards": 1.0
+            },
+            "rawStats": {
+              "Rushing Yards": 53.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 10.0
+            }
           },
           {
             "name": "Spencer Shrader",
             "proTeam": "IND",
             "position": "K",
             "slot": "K",
-            "points": 0.0,
+            "points": 12.0,
             "projected": 8.17,
             "breakdown": {},
             "rawStats": {}
@@ -25018,30 +25184,56 @@
             "proTeam": "MIN",
             "position": "QB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 14.65,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 7.24,
+            "projected": 14.67,
+            "breakdown": {
+              "TD Pass": 4.0,
+              "Rushing Yards": -0.2,
+              "Passing Yards": 7.44,
+              "Interceptions Thrown": -3.0
+            },
+            "rawStats": {
+              "TD Pass": 1.0,
+              "Rushing Yards": -2.0,
+              "Passing Yards": 186.0,
+              "Interceptions Thrown": 1.0
+            }
           },
           {
             "name": "Tyler Allgeier",
             "proTeam": "ARI",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 8.32,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 16.6,
+            "projected": 8.31,
+            "breakdown": {
+              "Rushing Yards": 8.3,
+              "Each reception": 1.0,
+              "Receiving Yards": 1.3,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Rushing Yards": 83.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 13.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Germie Bernard",
             "proTeam": "PIT",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 6.71,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 6.8,
+            "projected": 6.38,
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 5.8
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 58.0
+            }
           },
           {
             "name": "Jordan Love",
@@ -25049,7 +25241,7 @@
             "position": "QB",
             "slot": "BE",
             "points": 5.62,
-            "projected": 9.62,
+            "projected": 8.57,
             "breakdown": {
               "TD Pass": 4.0,
               "Rushing Yards": 0.7,
@@ -25070,58 +25262,82 @@
             "proTeam": "ATL",
             "position": "RB",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 17.73,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 26.3,
+            "projected": 17.78,
+            "breakdown": {
+              "Rushing Yards": 15.1,
+              "TD Rush": 6.0,
+              "Each reception": 2.0,
+              "Receiving Yards": 3.2
+            },
+            "rawStats": {
+              "Rushing Yards": 151.0,
+              "TD Rush": 1.0,
+              "Each reception": 2.0,
+              "Receiving Yards": 32.0
+            }
           },
           {
             "name": "Omarion Hampton",
             "proTeam": "LAC",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 13.59,
-            "breakdown": {},
-            "rawStats": {}
-          },
-          {
-            "name": "A.J. Brown",
-            "proTeam": "NE",
-            "position": "WR",
-            "slot": "BE",
-            "points": 0.0,
-            "projected": 0.0,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 19.9,
+            "projected": 13.96,
+            "breakdown": {
+              "Rushing Yards": 10.0,
+              "TD Rush": 6.0,
+              "Each reception": 2.0,
+              "Receiving Yards": 1.9
+            },
+            "rawStats": {
+              "Rushing Yards": 100.0,
+              "TD Rush": 1.0,
+              "Each reception": 2.0,
+              "Receiving Yards": 19.0
+            }
           },
           {
             "name": "Nico Collins",
             "proTeam": "HOU",
             "position": "WR",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 15.22,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 16.2,
+            "projected": 15.24,
+            "breakdown": {
+              "Each reception": 6.0,
+              "Receiving Yards": 10.2
+            },
+            "rawStats": {
+              "Each reception": 6.0,
+              "Receiving Yards": 102.0
+            }
           },
           {
             "name": "Zay Flowers",
             "proTeam": "BAL",
             "position": "WR",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 14.63,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 22.0,
+            "projected": 14.64,
+            "breakdown": {
+              "Each reception": 5.0,
+              "Receiving Yards": 11.0,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Each reception": 5.0,
+              "Receiving Yards": 110.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Bhayshul Tuten",
             "proTeam": "JAX",
             "position": "RB",
-            "slot": "RB",
+            "slot": "BE",
             "points": 0.0,
-            "projected": 18.63,
+            "projected": 0.0,
             "breakdown": {},
             "rawStats": {}
           },
@@ -25131,7 +25347,7 @@
             "position": "WR",
             "slot": "RB/WR/TE",
             "points": 16.5,
-            "projected": 14.12,
+            "projected": 13.56,
             "breakdown": {
               "Each reception": 4.0,
               "Receiving Yards": 6.5,
@@ -25148,30 +25364,50 @@
             "proTeam": "HOU",
             "position": "K",
             "slot": "K",
-            "points": 0.0,
+            "points": 13.0,
             "projected": 8.62,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "FG Made (50-59 yards)": 4.0
+            },
+            "rawStats": {
+              "FG Made (50-59 yards)": 1.0
+            }
           },
           {
             "name": "Chase Brown",
             "proTeam": "CIN",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 16.22,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 4.0,
+            "projected": 16.42,
+            "breakdown": {
+              "Rushing Yards": 2.7,
+              "Each reception": 1.0,
+              "Receiving Yards": 0.3
+            },
+            "rawStats": {
+              "Rushing Yards": 27.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 3.0
+            }
           },
           {
             "name": "Braelon Allen",
             "proTeam": "NYJ",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 8.22,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 8.4,
+            "projected": 8.25,
+            "breakdown": {
+              "Rushing Yards": 5.4,
+              "Each reception": 1.0,
+              "Receiving Yards": 2.0
+            },
+            "rawStats": {
+              "Rushing Yards": 54.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 20.0
+            }
           },
           {
             "name": "Josh Jacobs",
@@ -25188,30 +25424,34 @@
             "proTeam": "NO",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 10.4,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 6.8,
+            "projected": 9.93,
+            "breakdown": {
+              "Each reception": 3.0,
+              "Receiving Yards": 3.8
+            },
+            "rawStats": {
+              "Each reception": 3.0,
+              "Receiving Yards": 38.0
+            }
           },
           {
             "name": "Trevor Lawrence",
             "proTeam": "JAX",
             "position": "QB",
             "slot": "QB",
-            "points": 0.0,
-            "projected": 20.72,
-            "breakdown": {},
-            "rawStats": {}
-          },
-          {
-            "name": "Jadarian Price",
-            "proTeam": "SEA",
-            "position": "RB",
-            "slot": "BE",
-            "points": 0.0,
-            "projected": 7.98,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 15.42,
+            "projected": 20.67,
+            "breakdown": {
+              "Rushing Yards": 0.1,
+              "TD Rush": 6.0,
+              "Passing Yards": 10.32
+            },
+            "rawStats": {
+              "Rushing Yards": 1.0,
+              "TD Rush": 1.0,
+              "Passing Yards": 258.0
+            }
           },
           {
             "name": "Colston Loveland",
@@ -25219,7 +25459,7 @@
             "position": "TE",
             "slot": "TE",
             "points": -0.5,
-            "projected": 10.5,
+            "projected": 10.47,
             "breakdown": {
               "Each reception": 1.0,
               "Receiving Yards": 0.5,
@@ -25236,10 +25476,14 @@
             "proTeam": "SF",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 6.21,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 0.6,
+            "projected": 6.28,
+            "breakdown": {
+              "Rushing Yards": 0.6
+            },
+            "rawStats": {
+              "Rushing Yards": 6.0
+            }
           },
           {
             "name": "Makai Lemon",
@@ -25247,7 +25491,7 @@
             "position": "WR",
             "slot": "BE",
             "points": 16.1,
-            "projected": 7.3,
+            "projected": 7.25,
             "breakdown": {
               "Each reception": 5.0,
               "Receiving Yards": 5.1,
@@ -25258,6 +25502,38 @@
               "Receiving Yards": 51.0,
               "TD Reception": 1.0
             }
+          },
+          {
+            "name": "Brenton Strange",
+            "proTeam": "JAX",
+            "position": "TE",
+            "slot": "BE",
+            "points": 10.8,
+            "projected": 9.33,
+            "breakdown": {
+              "Each reception": 5.0,
+              "Receiving Yards": 5.8
+            },
+            "rawStats": {
+              "Each reception": 5.0,
+              "Receiving Yards": 58.0
+            }
+          },
+          {
+            "name": "Chris Rodriguez Jr.",
+            "proTeam": "JAX",
+            "position": "RB",
+            "slot": "RB",
+            "points": 21.8,
+            "projected": 15.6,
+            "breakdown": {
+              "Rushing Yards": 3.8,
+              "TD Rush": 18.0
+            },
+            "rawStats": {
+              "Rushing Yards": 38.0,
+              "TD Rush": 3.0
+            }
           }
         ]
       },
@@ -25265,10 +25541,10 @@
         "week": 12,
         "homeTeamId": 4,
         "awayTeamId": 3,
-        "homeScore": 33.3,
-        "awayScore": 50.84,
-        "homeScoreApi": 33.3,
-        "awayScoreApi": 50.84,
+        "homeScore": 108.3,
+        "awayScore": 103.54,
+        "homeScoreApi": 108.3,
+        "awayScoreApi": 103.54,
         "isBye": false,
         "homeLineup": [
           {
@@ -25286,20 +25562,36 @@
             "proTeam": "SF",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 18.06,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 19.1,
+            "projected": 18.09,
+            "breakdown": {
+              "Rushing Yards": 5.5,
+              "Each reception": 5.0,
+              "Receiving Yards": 2.6,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Rushing Yards": 55.0,
+              "Each reception": 5.0,
+              "Receiving Yards": 26.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Chris Olave",
             "proTeam": "NO",
             "position": "WR",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 14.47,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 19.9,
+            "projected": 13.82,
+            "breakdown": {
+              "Each reception": 7.0,
+              "Receiving Yards": 12.9
+            },
+            "rawStats": {
+              "Each reception": 7.0,
+              "Receiving Yards": 129.0
+            }
           },
           {
             "name": "Javonte Williams",
@@ -25307,7 +25599,7 @@
             "position": "RB",
             "slot": "RB/WR/TE",
             "points": 33.3,
-            "projected": 17.08,
+            "projected": 17.03,
             "breakdown": {
               "Rushing Yards": 10.1,
               "TD Rush": 12.0,
@@ -25329,7 +25621,7 @@
             "position": "WR",
             "slot": "BE",
             "points": 0.0,
-            "projected": 10.34,
+            "projected": 10.35,
             "breakdown": {},
             "rawStats": {}
           },
@@ -25348,38 +25640,64 @@
             "proTeam": "IND",
             "position": "TE",
             "slot": "TE",
-            "points": 0.0,
-            "projected": 7.47,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 12.3,
+            "projected": 7.49,
+            "breakdown": {
+              "Each reception": 6.0,
+              "Receiving Yards": 6.3
+            },
+            "rawStats": {
+              "Each reception": 6.0,
+              "Receiving Yards": 63.0
+            }
           },
           {
             "name": "Jayden Daniels",
             "proTeam": "WSH",
             "position": "QB",
             "slot": "QB",
-            "points": 0.0,
-            "projected": 19.13,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 5.1,
+            "projected": 19.11,
+            "breakdown": {
+              "Rushing Yards": 2.7,
+              "Passing Yards": 6.4,
+              "Interceptions Thrown": -3.0
+            },
+            "rawStats": {
+              "Rushing Yards": 27.0,
+              "Passing Yards": 160.0,
+              "Interceptions Thrown": 1.0
+            }
           },
           {
             "name": "Rhamondre Stevenson",
             "proTeam": "NE",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 12.99,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 42.0,
+            "projected": 13.1,
+            "breakdown": {
+              "Rushing Yards": 10.9,
+              "TD Rush": 18.0,
+              "Each reception": 4.0,
+              "Receiving Yards": 3.1,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Rushing Yards": 109.0,
+              "TD Rush": 3.0,
+              "Each reception": 4.0,
+              "Receiving Yards": 31.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Parker Washington",
             "proTeam": "JAX",
             "position": "WR",
-            "slot": "RB/WR/TE",
+            "slot": "BE",
             "points": 0.0,
-            "projected": 17.71,
+            "projected": 0.0,
             "breakdown": {},
             "rawStats": {}
           },
@@ -25389,7 +25707,7 @@
             "position": "RB",
             "slot": "RB",
             "points": 0.0,
-            "projected": 17.02,
+            "projected": 17.54,
             "breakdown": {},
             "rawStats": {}
           },
@@ -25398,8 +25716,8 @@
             "proTeam": "SEA",
             "position": "K",
             "slot": "K",
-            "points": 0.0,
-            "projected": 6.4,
+            "points": 5.0,
+            "projected": 6.3,
             "breakdown": {},
             "rawStats": {}
           },
@@ -25407,11 +25725,17 @@
             "name": "Stefon Diggs",
             "proTeam": "WSH",
             "position": "WR",
-            "slot": "BE",
-            "points": 0.0,
-            "projected": 12.62,
-            "breakdown": {},
-            "rawStats": {}
+            "slot": "RB/WR/TE",
+            "points": 13.6,
+            "projected": 12.61,
+            "breakdown": {
+              "Each reception": 7.0,
+              "Receiving Yards": 6.6
+            },
+            "rawStats": {
+              "Each reception": 7.0,
+              "Receiving Yards": 66.0
+            }
           },
           {
             "name": "Drake Maye",
@@ -25439,7 +25763,7 @@
             "position": "TE",
             "slot": "BE",
             "points": 3.3,
-            "projected": 8.2,
+            "projected": 8.19,
             "breakdown": {
               "Each reception": 2.0,
               "Receiving Yards": 1.3
@@ -25454,10 +25778,16 @@
             "proTeam": "WSH",
             "position": "TE",
             "slot": "BE",
-            "points": 0.0,
+            "points": 6.8,
             "projected": 9.37,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Each reception": 4.0,
+              "Receiving Yards": 2.8
+            },
+            "rawStats": {
+              "Each reception": 4.0,
+              "Receiving Yards": 28.0
+            }
           }
         ],
         "awayLineup": [
@@ -25466,20 +25796,36 @@
             "proTeam": "SEA",
             "position": "WR",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 21.6,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 26.8,
+            "projected": 21.1,
+            "breakdown": {
+              "Each reception": 7.0,
+              "Receiving Yards": 13.8,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Each reception": 7.0,
+              "Receiving Yards": 138.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Derrick Henry",
             "proTeam": "BAL",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 14.48,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 9.6,
+            "projected": 14.61,
+            "breakdown": {
+              "Rushing Yards": 8.3,
+              "Each reception": 1.0,
+              "Receiving Yards": 0.3
+            },
+            "rawStats": {
+              "Rushing Yards": 83.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 3.0
+            }
           },
           {
             "name": "Josh Allen",
@@ -25505,7 +25851,7 @@
             "position": "RB",
             "slot": "RB/WR/TE",
             "points": 16.5,
-            "projected": 16.79,
+            "projected": 17.09,
             "breakdown": {
               "Rushing Yards": 4.6,
               "TD Rush": 6.0,
@@ -25524,10 +25870,18 @@
             "proTeam": "TEN",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 14.28,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 14.2,
+            "projected": 14.23,
+            "breakdown": {
+              "Rushing Yards": 7.5,
+              "Each reception": 5.0,
+              "Receiving Yards": 1.7
+            },
+            "rawStats": {
+              "Rushing Yards": 75.0,
+              "Each reception": 5.0,
+              "Receiving Yards": 17.0
+            }
           },
           {
             "name": "DJ Moore",
@@ -25535,7 +25889,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 3.5,
-            "projected": 12.37,
+            "projected": 12.35,
             "breakdown": {
               "Each reception": 2.0,
               "Receiving Yards": 1.5
@@ -25551,7 +25905,7 @@
             "position": "TE",
             "slot": "BE",
             "points": 3.4,
-            "projected": 9.23,
+            "projected": 8.88,
             "breakdown": {
               "Each reception": 3.0,
               "Receiving Yards": 2.4,
@@ -25569,7 +25923,7 @@
             "position": "QB",
             "slot": "QB",
             "points": 21.54,
-            "projected": 17.21,
+            "projected": 17.26,
             "breakdown": {
               "TD Pass": 8.0,
               "Rushing Yards": 1.9,
@@ -25601,7 +25955,7 @@
             "position": "K",
             "slot": "K",
             "points": 7.0,
-            "projected": 9.08,
+            "projected": 9.27,
             "breakdown": {
               "FG Made (50-59 yards)": 4.0
             },
@@ -25614,30 +25968,52 @@
             "proTeam": "MIN",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
+            "points": 13.5,
             "projected": 11.46,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Rushing Yards": 5.8,
+              "TD Rush": 6.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 0.7
+            },
+            "rawStats": {
+              "Rushing Yards": 58.0,
+              "TD Rush": 1.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 7.0
+            }
           },
           {
             "name": "Tre Tucker",
             "proTeam": "LV",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 7.78,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 3.4,
+            "projected": 8.23,
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 2.4
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 24.0
+            }
           },
           {
             "name": "Caleb Douglas",
             "proTeam": "MIA",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 10.58,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 7.9,
+            "projected": 10.57,
+            "breakdown": {
+              "Each reception": 3.0,
+              "Receiving Yards": 4.9
+            },
+            "rawStats": {
+              "Each reception": 3.0,
+              "Receiving Yards": 49.0
+            }
           },
           {
             "name": "Jordan Addison",
@@ -25654,10 +26030,16 @@
             "proTeam": "CIN",
             "position": "TE",
             "slot": "TE",
-            "points": 0.0,
-            "projected": 7.61,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 2.1,
+            "projected": 9.61,
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 1.1
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 11.0
+            }
           },
           {
             "name": "Josh Downs",
@@ -25665,7 +26047,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 2.3,
-            "projected": 8.2,
+            "projected": 8.08,
             "breakdown": {
               "Each reception": 1.0,
               "Receiving Yards": 1.3
@@ -25680,10 +26062,16 @@
             "proTeam": "HOU",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 8.83,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 2.1,
+            "projected": 9.48,
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 1.1
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 11.0
+            }
           }
         ]
       },
@@ -25691,10 +26079,10 @@
         "week": 12,
         "homeTeamId": 8,
         "awayTeamId": 2,
-        "homeScore": 41.0,
-        "awayScore": 47.9,
-        "homeScoreApi": 41.0,
-        "awayScoreApi": 47.9,
+        "homeScore": 117.84,
+        "awayScore": 110.3,
+        "homeScoreApi": 117.84,
+        "awayScoreApi": 110.3,
         "isBye": false,
         "homeLineup": [
           {
@@ -25702,10 +26090,16 @@
             "proTeam": "CIN",
             "position": "WR",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 25.05,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 2.5,
+            "projected": 23.53,
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 1.5
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 15.0
+            }
           },
           {
             "name": "Saquon Barkley",
@@ -25713,7 +26107,7 @@
             "position": "RB",
             "slot": "RB",
             "points": 0.7,
-            "projected": 14.18,
+            "projected": 14.19,
             "breakdown": {
               "Rushing Yards": 0.7
             },
@@ -25727,7 +26121,7 @@
             "position": "WR",
             "slot": "BE",
             "points": 3.9,
-            "projected": 11.05,
+            "projected": 10.88,
             "breakdown": {
               "Each reception": 2.0,
               "Receiving Yards": 1.9
@@ -25743,7 +26137,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 11.7,
-            "projected": 14.96,
+            "projected": 14.97,
             "breakdown": {
               "Each reception": 5.0,
               "Receiving Yards": 6.7
@@ -25758,10 +26152,18 @@
             "proTeam": "SF",
             "position": "TE",
             "slot": "TE",
-            "points": 0.0,
-            "projected": 12.96,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 13.5,
+            "projected": 12.28,
+            "breakdown": {
+              "Each reception": 2.0,
+              "Receiving Yards": 5.5,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Each reception": 2.0,
+              "Receiving Yards": 55.0,
+              "TD Reception": 1.0
+            }
           },
           {
             "name": "Dallas Goedert",
@@ -25769,7 +26171,7 @@
             "position": "TE",
             "slot": "BE",
             "points": 1.9,
-            "projected": 8.29,
+            "projected": 8.24,
             "breakdown": {
               "Each reception": 1.0,
               "Receiving Yards": 0.9
@@ -25784,20 +26186,36 @@
             "proTeam": "SF",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 10.83,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 16.9,
+            "projected": 9.87,
+            "breakdown": {
+              "Rushing Yards": 2.2,
+              "Each reception": 6.0,
+              "Receiving Yards": 8.7
+            },
+            "rawStats": {
+              "Rushing Yards": 22.0,
+              "Each reception": 6.0,
+              "Receiving Yards": 87.0
+            }
           },
           {
             "name": "Ollie Gordon II",
             "proTeam": "MIA",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
+            "points": 18.3,
             "projected": 13.95,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Rushing Yards": 6.5,
+              "Each reception": 7.0,
+              "Receiving Yards": 4.8
+            },
+            "rawStats": {
+              "Rushing Yards": 65.0,
+              "Each reception": 7.0,
+              "Receiving Yards": 48.0
+            }
           },
           {
             "name": "Jared Goff",
@@ -25805,7 +26223,7 @@
             "position": "QB",
             "slot": "BE",
             "points": 13.82,
-            "projected": 13.77,
+            "projected": 13.85,
             "breakdown": {
               "TD Pass": 4.0,
               "Rushing Yards": 1.0,
@@ -25826,30 +26244,52 @@
             "proTeam": "HOU",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 8.4,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 8.8,
+            "projected": 8.41,
+            "breakdown": {
+              "Rushing Yards": 1.3,
+              "Each reception": 4.0,
+              "Receiving Yards": 3.5
+            },
+            "rawStats": {
+              "Rushing Yards": 13.0,
+              "Each reception": 4.0,
+              "Receiving Yards": 35.0
+            }
           },
           {
             "name": "C.J. Stroud",
             "proTeam": "HOU",
             "position": "QB",
             "slot": "QB",
-            "points": 0.0,
-            "projected": 18.87,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 16.54,
+            "projected": 18.86,
+            "breakdown": {
+              "TD Pass": 8.0,
+              "Rushing Yards": 2.7,
+              "Passing Yards": 13.84
+            },
+            "rawStats": {
+              "TD Pass": 2.0,
+              "Rushing Yards": 27.0,
+              "Passing Yards": 346.0
+            }
           },
           {
             "name": "Malik Washington",
             "proTeam": "MIA",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
-            "projected": 8.47,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 3.3,
+            "projected": 8.46,
+            "breakdown": {
+              "Each reception": 2.0,
+              "Receiving Yards": 1.3
+            },
+            "rawStats": {
+              "Each reception": 2.0,
+              "Receiving Yards": 13.0
+            }
           },
           {
             "name": "Tyler Bass",
@@ -25857,7 +26297,7 @@
             "position": "K",
             "slot": "K",
             "points": 9.0,
-            "projected": 8.84,
+            "projected": 8.71,
             "breakdown": {
               "FG Made (50-59 yards)": 8.0
             },
@@ -25870,20 +26310,38 @@
             "proTeam": "NYJ",
             "position": "WR",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 14.11,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 11.4,
+            "projected": 14.26,
+            "breakdown": {
+              "Each reception": 4.0,
+              "Receiving Yards": 9.4,
+              "Total Fumbles Lost": -2.0
+            },
+            "rawStats": {
+              "Each reception": 4.0,
+              "Receiving Yards": 94.0,
+              "Total Fumbles Lost": 1.0
+            }
           },
           {
             "name": "Jonathan Taylor",
             "proTeam": "IND",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
+            "points": 32.9,
             "projected": 14.02,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Rushing Yards": 13.3,
+              "TD Rush": 12.0,
+              "Each reception": 3.0,
+              "Receiving Yards": 4.6
+            },
+            "rawStats": {
+              "Rushing Yards": 133.0,
+              "TD Rush": 2.0,
+              "Each reception": 3.0,
+              "Receiving Yards": 46.0
+            }
           },
           {
             "name": "Emmett Johnson",
@@ -25891,7 +26349,7 @@
             "position": "RB",
             "slot": "RB/WR/TE",
             "points": 19.6,
-            "projected": 17.59,
+            "projected": 17.69,
             "breakdown": {
               "Rushing Yards": 7.2,
               "TD Rush": 6.0,
@@ -25911,9 +26369,9 @@
             "name": "Brock Bowers",
             "proTeam": "LV",
             "position": "TE",
-            "slot": "TE",
+            "slot": "BE",
             "points": 0.0,
-            "projected": 15.13,
+            "projected": 0.0,
             "breakdown": {},
             "rawStats": {}
           },
@@ -25923,7 +26381,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 43.0,
-            "projected": 14.4,
+            "projected": 14.28,
             "breakdown": {
               "Each reception": 11.0,
               "Receiving Yards": 20.0,
@@ -25940,10 +26398,18 @@
             "proTeam": "HOU",
             "position": "RB",
             "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 11.25,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 6.9,
+            "projected": 11.26,
+            "breakdown": {
+              "Rushing Yards": 3.5,
+              "Each reception": 2.0,
+              "Receiving Yards": 1.4
+            },
+            "rawStats": {
+              "Rushing Yards": 35.0,
+              "Each reception": 2.0,
+              "Receiving Yards": 14.0
+            }
           },
           {
             "name": "Kyle Monangai",
@@ -25951,7 +26417,7 @@
             "position": "RB",
             "slot": "BE",
             "points": 15.9,
-            "projected": 7.79,
+            "projected": 7.85,
             "breakdown": {
               "Rushing Yards": 1.5,
               "TD Rush": 12.0,
@@ -25966,22 +26432,12 @@
             }
           },
           {
-            "name": "Jalen Coker",
-            "proTeam": "CAR",
-            "position": "WR",
-            "slot": "BE",
-            "points": 0.0,
-            "projected": 9.01,
-            "breakdown": {},
-            "rawStats": {}
-          },
-          {
             "name": "Brock Purdy",
             "proTeam": "SF",
             "position": "QB",
-            "slot": "QB",
+            "slot": "BE",
             "points": 0.0,
-            "projected": 15.93,
+            "projected": 0.0,
             "breakdown": {},
             "rawStats": {}
           },
@@ -25991,7 +26447,7 @@
             "position": "WR",
             "slot": "WR",
             "points": 4.9,
-            "projected": 16.68,
+            "projected": 16.01,
             "breakdown": {
               "Each reception": 1.0,
               "Receiving Yards": 3.9
@@ -26007,7 +26463,7 @@
             "position": "TE",
             "slot": "BE",
             "points": 11.1,
-            "projected": 11.46,
+            "projected": 11.31,
             "breakdown": {
               "Each reception": 4.0,
               "Receiving Yards": 7.1
@@ -26022,17 +26478,25 @@
             "proTeam": "SEA",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 11.67,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 10.0,
+            "projected": 11.55,
+            "breakdown": {
+              "Rushing Yards": 5.8,
+              "Each reception": 3.0,
+              "Receiving Yards": 1.2
+            },
+            "rawStats": {
+              "Rushing Yards": 58.0,
+              "Each reception": 3.0,
+              "Receiving Yards": 12.0
+            }
           },
           {
             "name": "Will Reichard",
             "proTeam": "MIN",
             "position": "K",
             "slot": "K",
-            "points": 0.0,
+            "points": 4.0,
             "projected": 9.55,
             "breakdown": {},
             "rawStats": {}
@@ -26052,48 +26516,94 @@
             "proTeam": "NO",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
-            "projected": 11.96,
-            "breakdown": {},
-            "rawStats": {}
-          },
-          {
-            "name": "Jakobi Meyers",
-            "proTeam": "JAX",
-            "position": "WR",
-            "slot": "BE",
-            "points": 0.0,
-            "projected": 12.39,
-            "breakdown": {},
-            "rawStats": {}
+            "points": 11.9,
+            "projected": 11.02,
+            "breakdown": {
+              "Rushing Yards": 4.7,
+              "Each reception": 5.0,
+              "Receiving Yards": 2.2
+            },
+            "rawStats": {
+              "Rushing Yards": 47.0,
+              "Each reception": 5.0,
+              "Receiving Yards": 22.0
+            }
           },
           {
             "name": "Ladd McConkey",
             "proTeam": "LAC",
             "position": "WR",
-            "slot": "RB/WR/TE",
-            "points": 0.0,
-            "projected": 12.23,
-            "breakdown": {},
-            "rawStats": {}
+            "slot": "BE",
+            "points": 5.8,
+            "projected": 11.76,
+            "breakdown": {
+              "Each reception": 2.0,
+              "Receiving Yards": 3.8
+            },
+            "rawStats": {
+              "Each reception": 2.0,
+              "Receiving Yards": 38.0
+            }
           },
           {
             "name": "KC Concepcion",
             "proTeam": "CLE",
             "position": "WR",
-            "slot": "BE",
-            "points": 0.0,
-            "projected": 11.69,
-            "breakdown": {},
-            "rawStats": {}
+            "slot": "RB/WR/TE",
+            "points": 11.3,
+            "projected": 12.26,
+            "breakdown": {
+              "Rushing Yards": 0.1,
+              "Each reception": 5.0,
+              "Receiving Yards": 6.2
+            },
+            "rawStats": {
+              "Rushing Yards": 1.0,
+              "Each reception": 5.0,
+              "Receiving Yards": 62.0
+            }
           },
           {
             "name": "Antonio Williams",
             "proTeam": "WSH",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
+            "points": 7.2,
             "projected": 11.53,
+            "breakdown": {
+              "Each reception": 4.0,
+              "Receiving Yards": 3.2
+            },
+            "rawStats": {
+              "Each reception": 4.0,
+              "Receiving Yards": 32.0
+            }
+          },
+          {
+            "name": "Michael Mayer",
+            "proTeam": "LV",
+            "position": "TE",
+            "slot": "TE",
+            "points": 18.3,
+            "projected": 7.52,
+            "breakdown": {
+              "Each reception": 5.0,
+              "Receiving Yards": 7.3,
+              "TD Reception": 6.0
+            },
+            "rawStats": {
+              "Each reception": 5.0,
+              "Receiving Yards": 73.0,
+              "TD Reception": 1.0
+            }
+          },
+          {
+            "name": "Baker Mayfield",
+            "proTeam": "TB",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 10.88,
             "breakdown": {},
             "rawStats": {}
           }
