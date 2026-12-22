@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T12:47:27.120154",
+  "lastUpdated": "2026-12-22T12:24:51.301605",
   "season": 2026,
   "leagueId": 12705243,
   "settings": {
@@ -14,7 +14,7 @@
       ]
     ]
   },
-  "finalizedWeek": 14,
+  "finalizedWeek": 15,
   "scoringRules": {
     "4": {
       "default": 4.0,
@@ -31186,10 +31186,18 @@
             "proTeam": "NE",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
+            "points": 16.4,
             "projected": 13.56,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Rushing Yards": 8.1,
+              "Each reception": 4.0,
+              "Receiving Yards": 4.3
+            },
+            "rawStats": {
+              "Rushing Yards": 81.0,
+              "Each reception": 4.0,
+              "Receiving Yards": 43.0
+            }
           },
           {
             "name": "Parker Washington",
@@ -31626,9 +31634,9 @@
         "homeTeamId": 1,
         "awayTeamId": 2,
         "homeScore": 140.94,
-        "awayScore": 108.58,
+        "awayScore": 133.38,
         "homeScoreApi": 140.94,
-        "awayScoreApi": 108.58,
+        "awayScoreApi": 133.38,
         "isBye": false,
         "homeLineup": [
           {
@@ -31756,10 +31764,16 @@
             "proTeam": "KC",
             "position": "QB",
             "slot": "BE",
-            "points": 0.0,
+            "points": 4.46,
             "projected": 15.73,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Rushing Yards": 2.1,
+              "Passing Yards": 4.36
+            },
+            "rawStats": {
+              "Rushing Yards": 21.0,
+              "Passing Yards": 109.0
+            }
           },
           {
             "name": "Cam Little",
@@ -31968,10 +31982,16 @@
             "proTeam": "KC",
             "position": "TE",
             "slot": "BE",
-            "points": 0.0,
+            "points": 11.2,
             "projected": 11.58,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Each reception": 5.0,
+              "Receiving Yards": 6.2
+            },
+            "rawStats": {
+              "Each reception": 5.0,
+              "Receiving Yards": 62.0
+            }
           },
           {
             "name": "Zach Charbonnet",
@@ -32006,10 +32026,20 @@
             "proTeam": "KC",
             "position": "RB",
             "slot": "RB",
-            "points": 0.0,
+            "points": 24.8,
             "projected": 22.58,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Rushing Yards": 11.3,
+              "TD Rush": 12.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 0.5
+            },
+            "rawStats": {
+              "Rushing Yards": 113.0,
+              "TD Rush": 2.0,
+              "Each reception": 1.0,
+              "Receiving Yards": 5.0
+            }
           },
           {
             "name": "Travis Etienne Jr.",
@@ -32143,9 +32173,9 @@
         "week": 15,
         "homeTeamId": 3,
         "awayTeamId": 6,
-        "homeScore": 127.04,
+        "homeScore": 128.64,
         "awayScore": 87.5,
-        "homeScoreApi": 127.04,
+        "homeScoreApi": 128.64,
         "awayScoreApi": 87.5,
         "isBye": false,
         "homeLineup": [
@@ -32342,10 +32372,16 @@
             "proTeam": "KC",
             "position": "WR",
             "slot": "RB/WR/TE",
-            "points": 0.0,
+            "points": 1.6,
             "projected": 9.65,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Each reception": 1.0,
+              "Receiving Yards": 0.6
+            },
+            "rawStats": {
+              "Each reception": 1.0,
+              "Receiving Yards": 6.0
+            }
           },
           {
             "name": "Xavier Hutchinson",
@@ -33056,10 +33092,16 @@
             "proTeam": "KC",
             "position": "WR",
             "slot": "BE",
-            "points": 0.0,
+            "points": 2.7,
             "projected": 9.55,
-            "breakdown": {},
-            "rawStats": {}
+            "breakdown": {
+              "Each reception": 2.0,
+              "Receiving Yards": 0.7
+            },
+            "rawStats": {
+              "Each reception": 2.0,
+              "Receiving Yards": 7.0
+            }
           },
           {
             "name": "George Pickens",
@@ -33250,8 +33292,1046 @@
             "proTeam": "KC",
             "position": "RB",
             "slot": "BE",
-            "points": 0.0,
+            "points": 1.9,
             "projected": 6.05,
+            "breakdown": {
+              "Rushing Yards": 1.9
+            },
+            "rawStats": {
+              "Rushing Yards": 19.0
+            }
+          },
+          {
+            "name": "Devin Singletary",
+            "proTeam": "NYG",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "week": 16,
+        "homeTeamId": 4,
+        "awayTeamId": 1,
+        "homeScore": 0,
+        "awayScore": 0,
+        "homeScoreApi": 0.0,
+        "awayScoreApi": 0.0,
+        "isBye": false,
+        "homeLineup": [
+          {
+            "name": "Christian McCaffrey",
+            "proTeam": "SF",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 19.03,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Chris Olave",
+            "proTeam": "NO",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 15.45,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Javonte Williams",
+            "proTeam": "DAL",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 16.25,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Emeka Egbuka",
+            "proTeam": "TB",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 9.91,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "proTeam": "CAR",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 13.65,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Tyler Warren",
+            "proTeam": "IND",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 10.17,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jayden Daniels",
+            "proTeam": "WSH",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 10.11,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Rhamondre Stevenson",
+            "proTeam": "NE",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 15.06,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Parker Washington",
+            "proTeam": "JAX",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 16.55,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Chuba Hubbard",
+            "proTeam": "CAR",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 18.88,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jason Myers",
+            "proTeam": "SEA",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 7.93,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Stefon Diggs",
+            "proTeam": "WSH",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 10.37,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Drake Maye",
+            "proTeam": "NE",
+            "position": "QB",
+            "slot": "IR",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Dalton Kincaid",
+            "proTeam": "BUF",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 7.71,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Bryce Young",
+            "proTeam": "CAR",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 11.7,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Justice Hill",
+            "proTeam": "BAL",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 10.05,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Dylan Sampson",
+            "proTeam": "CLE",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 8.62,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ],
+        "awayLineup": [
+          {
+            "name": "Jahmyr Gibbs",
+            "proTeam": "DET",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 26.48,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Drake London",
+            "proTeam": "ATL",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 15.64,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Ashton Jeanty",
+            "proTeam": "LV",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 18.94,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Malik Nabers",
+            "proTeam": "NYG",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 15.01,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Quinshon Judkins",
+            "proTeam": "CLE",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 12.22,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Bucky Irving",
+            "proTeam": "TB",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Sam LaPorta",
+            "proTeam": "DET",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 9.83,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "DK Metcalf",
+            "proTeam": "PIT",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 10.73,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Patrick Mahomes",
+            "proTeam": "KC",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 13.41,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Cam Little",
+            "proTeam": "JAX",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 10.02,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Rome Odunze",
+            "proTeam": "CHI",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 13.21,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "T.J. Hockenson",
+            "proTeam": "MIN",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 11.57,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jakobi Meyers",
+            "proTeam": "JAX",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 11.53,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jacory Croskey-Merritt",
+            "proTeam": "WSH",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 9.81,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Dak Prescott",
+            "proTeam": "DAL",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 15.06,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jalen Coker",
+            "proTeam": "CAR",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.22,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ]
+      },
+      {
+        "week": 16,
+        "homeTeamId": 2,
+        "awayTeamId": 7,
+        "homeScore": 0,
+        "awayScore": 0,
+        "homeScoreApi": 0.0,
+        "awayScoreApi": 0.0,
+        "isBye": false,
+        "homeLineup": [
+          {
+            "name": "Brock Bowers",
+            "proTeam": "LV",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 16.69,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "DeVonta Smith",
+            "proTeam": "PHI",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 15.05,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Kyle Monangai",
+            "proTeam": "CHI",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.19,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Brock Purdy",
+            "proTeam": "SF",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 16.07,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Matthew Golden",
+            "proTeam": "GB",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 16.5,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Travis Kelce",
+            "proTeam": "KC",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.45,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Zach Charbonnet",
+            "proTeam": "SEA",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 15.66,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Will Reichard",
+            "proTeam": "MIN",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 8.1,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Kenneth Walker III",
+            "proTeam": "KC",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 19.6,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "proTeam": "NO",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 14.92,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Ladd McConkey",
+            "proTeam": "LAC",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 13.49,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "KC Concepcion",
+            "proTeam": "CLE",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 11.1,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Makai Lemon",
+            "proTeam": "PHI",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 7.54,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Marvin Harrison Jr.",
+            "proTeam": "HOU",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 9.2,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Pat Bryant",
+            "proTeam": "DEN",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 12.71,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Raheim Sanders",
+            "proTeam": "CLE",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.45,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ],
+        "awayLineup": [
+          {
+            "name": "James Cook III",
+            "proTeam": "BUF",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 15.97,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Justin Jefferson",
+            "proTeam": "MIN",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 19.65,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Trey McBride",
+            "proTeam": "ARI",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 14.68,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Davante Adams",
+            "proTeam": "LAR",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.85,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Joe Burrow",
+            "proTeam": "CIN",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 16.65,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Tee Higgins",
+            "proTeam": "CIN",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 13.98,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jameson Williams",
+            "proTeam": "DET",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 13.1,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jaylen Warren",
+            "proTeam": "PIT",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 14.07,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "J.K. Dobbins",
+            "proTeam": "JAX",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 6.7,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Aaron Jones Sr.",
+            "proTeam": "MIN",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 10.53,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Isiah Pacheco",
+            "proTeam": "DET",
+            "position": "RB",
+            "slot": "IR",
+            "points": 0.0,
+            "projected": 1.94,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Luther Burden III",
+            "proTeam": "CHI",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 13.82,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Khalil Shakir",
+            "proTeam": "BUF",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.87,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Blake Corum",
+            "proTeam": "LAR",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 15.87,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Audric Estime",
+            "proTeam": "NO",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 5.8,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Drew Stevens",
+            "proTeam": "WSH",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Chig Okonkwo",
+            "proTeam": "WSH",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 6.77,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ]
+      },
+      {
+        "week": 16,
+        "homeTeamId": 3,
+        "awayTeamId": 8,
+        "homeScore": 0,
+        "awayScore": 0,
+        "homeScoreApi": 0.0,
+        "awayScoreApi": 0.0,
+        "isBye": false,
+        "homeLineup": [
+          {
+            "name": "Jaxon Smith-Njigba",
+            "proTeam": "SEA",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 20.0,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Derrick Henry",
+            "proTeam": "BAL",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 15.39,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Josh Allen",
+            "proTeam": "BUF",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 17.52,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Kyren Williams",
+            "proTeam": "LAR",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 9.19,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Tony Pollard",
+            "proTeam": "TEN",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 22.07,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "DJ Moore",
+            "proTeam": "BUF",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 12.7,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "RJ Harvey",
+            "proTeam": "DEN",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 12.4,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jordan Mason",
+            "proTeam": "MIN",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 7.92,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Caleb Douglas",
+            "proTeam": "MIA",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 10.36,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jordan Addison",
+            "proTeam": "MIN",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.32,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Josh Downs",
+            "proTeam": "KC",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 9.42,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Xavier Hutchinson",
+            "proTeam": "HOU",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 9.54,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Cam Ward",
+            "proTeam": "TEN",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 18.21,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Cade Otton",
+            "proTeam": "TB",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 8.28,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Pat Freiermuth",
+            "proTeam": "PIT",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 7.37,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jason Sanders",
+            "proTeam": "NYJ",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 10.8,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ],
+        "awayLineup": [
+          {
+            "name": "Ja'Marr Chase",
+            "proTeam": "CIN",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 20.62,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Saquon Barkley",
+            "proTeam": "PHI",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 12.43,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Rashee Rice",
+            "proTeam": "KC",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 9.38,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "George Pickens",
+            "proTeam": "DAL",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 14.43,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "George Kittle",
+            "proTeam": "SF",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 12.24,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Dallas Goedert",
+            "proTeam": "PHI",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 7.54,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Deebo Samuel Sr.",
+            "proTeam": "SF",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 12.53,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Ollie Gordon II",
+            "proTeam": "MIA",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 13.28,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jared Goff",
+            "proTeam": "DET",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 14.65,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Woody Marks",
+            "proTeam": "HOU",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 10.17,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "C.J. Stroud",
+            "proTeam": "HOU",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 15.53,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Malik Washington",
+            "proTeam": "MIA",
+            "position": "WR",
+            "slot": "IR",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Tyler Bass",
+            "proTeam": "BUF",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 7.89,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Garrett Wilson",
+            "proTeam": "NYJ",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 12.66,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jonathan Taylor",
+            "proTeam": "IND",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 17.55,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Emmett Johnson",
+            "proTeam": "KC",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 5.68,
             "breakdown": {},
             "rawStats": {}
           },
@@ -33262,6 +34342,360 @@
             "slot": "BE",
             "points": 0.0,
             "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ]
+      },
+      {
+        "week": 16,
+        "homeTeamId": 6,
+        "awayTeamId": 5,
+        "homeScore": 0,
+        "awayScore": 0,
+        "homeScoreApi": 0.0,
+        "awayScoreApi": 0.0,
+        "isBye": false,
+        "homeLineup": [
+          {
+            "name": "Amon-Ra St. Brown",
+            "proTeam": "DET",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 18.6,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "CeeDee Lamb",
+            "proTeam": "DAL",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 19.49,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jeremiyah Love",
+            "proTeam": "ARI",
+            "position": "RB",
+            "slot": "IR",
+            "points": 0.0,
+            "projected": 9.65,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Breece Hall",
+            "proTeam": "NYJ",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 13.1,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "D'Andre Swift",
+            "proTeam": "CHI",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 15.38,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Harold Fannin Jr.",
+            "proTeam": "CLE",
+            "position": "TE",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 11.63,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Carnell Tate",
+            "proTeam": "TEN",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Mike Evans",
+            "proTeam": "SF",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 12.34,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Caleb Williams",
+            "proTeam": "CHI",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 16.4,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Isaiah Likely",
+            "proTeam": "NYG",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 13.94,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jonah Coleman",
+            "proTeam": "DEN",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 14.77,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Cam Skattebo",
+            "proTeam": "NYG",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 9.89,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Spencer Shrader",
+            "proTeam": "IND",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 8.55,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Kirk Cousins",
+            "proTeam": "MIN",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.32,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Tyler Allgeier",
+            "proTeam": "ARI",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 8.15,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jordan Love",
+            "proTeam": "GB",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 14.55,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Dominic Zvada",
+            "proTeam": "NYG",
+            "position": "K",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          }
+        ],
+        "awayLineup": [
+          {
+            "name": "Bijan Robinson",
+            "proTeam": "ATL",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 19.08,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Omarion Hampton",
+            "proTeam": "LAC",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 14.09,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Nico Collins",
+            "proTeam": "HOU",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 13.07,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Zay Flowers",
+            "proTeam": "BAL",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 13.98,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Bhayshul Tuten",
+            "proTeam": "JAX",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 18.24,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Christian Watson",
+            "proTeam": "GB",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 16.29,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Ka'imi Fairbairn",
+            "proTeam": "HOU",
+            "position": "K",
+            "slot": "K",
+            "points": 0.0,
+            "projected": 8.86,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Chase Brown",
+            "proTeam": "CIN",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 15.07,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Braelon Allen",
+            "proTeam": "NYJ",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 11.56,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Josh Jacobs",
+            "proTeam": "GB",
+            "position": "RB",
+            "slot": "RB",
+            "points": 0.0,
+            "projected": 15.85,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Jordyn Tyson",
+            "proTeam": "NO",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 8.08,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Trevor Lawrence",
+            "proTeam": "JAX",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 16.71,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Colston Loveland",
+            "proTeam": "CHI",
+            "position": "TE",
+            "slot": "IR",
+            "points": 0.0,
+            "projected": 0.0,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Kaelon Black",
+            "proTeam": "SF",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 5.05,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "AJ Barner",
+            "proTeam": "SEA",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 7.1,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Sean Tucker",
+            "proTeam": "TB",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 17.92,
+            "breakdown": {},
+            "rawStats": {}
+          },
+          {
+            "name": "Anthony Richardson Sr.",
+            "proTeam": "IND",
+            "position": "QB",
+            "slot": "QB",
+            "points": 0.0,
+            "projected": 14.74,
             "breakdown": {},
             "rawStats": {}
           }
@@ -33862,42 +35296,84 @@
       {
         "teamId": 4,
         "rank": 1,
-        "score": 84.0
+        "score": 95.6
       },
       {
         "teamId": 1,
         "rank": 2,
-        "score": 70.65
+        "score": 81.6
       },
       {
         "teamId": 2,
         "rank": 3,
-        "score": 64.0
+        "score": 69.35
       },
       {
         "teamId": 7,
         "rank": 4,
-        "score": 55.05
-      },
-      {
-        "teamId": 5,
-        "rank": 5,
-        "score": 54.4
-      },
-      {
-        "teamId": 6,
-        "rank": 6,
-        "score": 53.45
+        "score": 59.25
       },
       {
         "teamId": 3,
+        "rank": 5,
+        "score": 57.4
+      },
+      {
+        "teamId": 5,
+        "rank": 6,
+        "score": 57.0
+      },
+      {
+        "teamId": 6,
         "rank": 7,
-        "score": 49.65
+        "score": 56.6
       },
       {
         "teamId": 8,
         "rank": 8,
-        "score": 47.05
+        "score": 56.3
+      }
+    ],
+    "16": [
+      {
+        "teamId": 4,
+        "rank": 1,
+        "score": 94.15
+      },
+      {
+        "teamId": 1,
+        "rank": 2,
+        "score": 80.4
+      },
+      {
+        "teamId": 2,
+        "rank": 3,
+        "score": 68.15
+      },
+      {
+        "teamId": 7,
+        "rank": 4,
+        "score": 57.9
+      },
+      {
+        "teamId": 3,
+        "rank": 5,
+        "score": 56.2
+      },
+      {
+        "teamId": 5,
+        "rank": 6,
+        "score": 56.0
+      },
+      {
+        "teamId": 6,
+        "rank": 7,
+        "score": 55.55
+      },
+      {
+        "teamId": 8,
+        "rank": 8,
+        "score": 55.1
       }
     ]
   },
